@@ -2,7 +2,7 @@
 
 ***
 
-## Game
+## Minecraft
 
 A copy of Minecraft: Java Edition is required. I highly advise against piracy as it is illegal and may lead to potential issues with the game due to illegitimate sources.
 
