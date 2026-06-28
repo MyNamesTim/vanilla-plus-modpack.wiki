@@ -6,7 +6,7 @@
 
 A copy of Minecraft: Java Edition is required. I highly advise against piracy as it is illegal and may lead to potential issues with the game due to illegitimate sources.
 
-You do **not** need to launch the game before you begin to mod it.
+You do **not** need to launch the vanilla version of the game before you begin to mod it.
 
 ## Java
 
