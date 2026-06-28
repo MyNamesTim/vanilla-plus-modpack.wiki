@@ -4,11 +4,13 @@
 
 ## Minecraft
 
-A copy of Minecraft: Java Edition is required. I highly advise against piracy as it is illegal and may lead to potential issues with the game due to illegitimate sources.
+### A copy of Minecraft: Java Edition is required. I highly advise against piracy as it is illegal and may lead to potential issues with the game due to illegitimate sources.
 
 You do **not** need to launch the vanilla version of the game before you begin to mod it.
 
 ## Java
+
+### Java JDK 21 is required.
 
 Navigate to [Oracle](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)'s website and look for a version of **Java SE Development Kit 21.0.10** that fits your operating system and CPU instruction set architecture.
 
