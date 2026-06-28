@@ -28,7 +28,9 @@ Next, ensure that the value of the dropdown entitled "NeoForge Version" is set t
 
 Once you have completed the aforementioned steps, you can then press the "Click Here to Download Installer" button. A .jar file entitled "neoforge-21.1.234-installer" should download. If your browser flags the file, first ensure that you are using the website listed above. If you are not, immediately delete the file and run a security scan and clear your browser's cache. If you are using the previously listed website, you can simply click "Allow" (or something else along those lines, the name of the button is entirely dependent on what browser you are using) and continue with the installation process.
 
-Finally, it is time to actually install NeoForge as a playable version of Minecraft 1.21. Navigate to your system's file management application (File Explorer on Windows, Finder on macOS, Dolphin on KDE Plasma Linux, Nautilus on GNOME Linux, Nemo on Cinnamon/Mint Linux, Thunar on Xcfe Linux, etc.). Locate the previously downloaded "neoforge-21.1.234-installer.jar" file and double-click it to run the installer. If you are having trouble launching the installer file, ensure that you have a runtime of Java properly installed.
+Now it is time to actually install NeoForge as a playable version of Minecraft 1.21. Navigate to your system's file management application (File Explorer on Windows, Finder on macOS, Dolphin on KDE Plasma Linux, Nautilus on GNOME Linux, Nemo on Cinnamon/Mint Linux, Thunar on Xcfe Linux, etc.). Locate the previously downloaded "neoforge-21.1.234-installer.jar" file and double-click it to run the installer. If you are having trouble launching the installer file, ensure that you have a runtime of Java properly installed.
+
+Finally, open the Minecraft launcher. Click "Minecraft: Java Edition" in the sidebar to the left. On the left of the large green "Play" button, you should see a version of the game entitled "NeoForge" with a subtitle of "neoforge-21.1.234" underneath it. If you see this, it means that you have successfully installed NeoForge for Minecraft 1.21.1.
 
 ## Adding Mods
 
